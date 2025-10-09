@@ -3,6 +3,7 @@ import { DriveLinks } from "@/components/drive-links"
 import { Footer } from "@/components/footer"
 import { Navigation } from "@/components/navigation"
 import { AlertCircle } from "lucide-react"
+import Image from "next/image"
 
 export default function Home() {
   return (
@@ -34,6 +35,25 @@ export default function Home() {
                   videos, and access direct links to various cloud storage platforms where more content is archived.
                   Explore the galleries to see her stunning photoshoots and video content.
                 </p>
+              </div>
+
+              <div className="grid md:grid-cols-2 gap-6 mt-8">
+                <div className="relative aspect-[3/4] rounded-xl overflow-hidden border-2 border-pink-300/30">
+                  <Image
+                    src="/images/home-cover1.jpg"
+                    alt="Arpa Roy Featured Photo 1"
+                    fill
+                    className="object-cover hover:scale-105 transition-transform duration-500"
+                  />
+                </div>
+                <div className="relative aspect-[3/4] rounded-xl overflow-hidden border-2 border-pink-300/30">
+                  <Image
+                    src="/images/home-cover2.jpg"
+                    alt="Arpa Roy Featured Photo 2"
+                    fill
+                    className="object-cover hover:scale-105 transition-transform duration-500"
+                  />
+                </div>
               </div>
             </div>
 
