@@ -1,8 +1,7 @@
-import { Hero } from "@/components/hero"
 import { DriveLinks } from "@/components/drive-links"
 import { Footer } from "@/components/footer"
 import { Navigation } from "@/components/navigation"
-import { AlertCircle } from "lucide-react"
+import { AlertCircle, ArrowDown } from "lucide-react"
 import Image from "next/image"
 
 export default function Home() {
@@ -10,7 +9,24 @@ export default function Home() {
     <>
       <Navigation />
       <main className="min-h-screen pt-16">
-        <Hero />
+        <section className="py-12 px-4">
+          <div className="container mx-auto max-w-4xl">
+            <div className="flex flex-col items-center justify-center gap-6">
+              <div className="relative w-48 h-48 rounded-full overflow-hidden border-4 border-pink-400/50 shadow-2xl">
+                <Image src="/images/profile.jpg" alt="Arpa Roy Profile Picture" fill className="object-cover" />
+              </div>
+              <div className="text-center">
+                <h1 className="text-5xl font-bold bg-gradient-to-r from-pink-600 to-rose-500 bg-clip-text text-transparent mb-2">
+                  Arpa Roy
+                </h1>
+                <p className="text-xl text-muted-foreground">Bangladeshi & Poland Model</p>
+                <p className="text-lg text-foreground/70 mt-2">
+                  Explore the stunning portfolio of fashion, beauty, and lifestyle content
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
 
         <section className="py-12 px-4">
           <div className="container mx-auto max-w-4xl">
@@ -35,6 +51,16 @@ export default function Home() {
                   videos, and access direct links to various cloud storage platforms where more content is archived.
                   Explore the galleries to see her stunning photoshoots and video content.
                 </p>
+                <div className="bg-gradient-to-r from-pink-500/20 to-rose-500/20 rounded-xl p-6 mt-6 border border-pink-300/30">
+                  <div className="flex items-center gap-3 mb-3">
+                    <ArrowDown className="h-6 w-6 text-pink-500 animate-bounce" />
+                    <h3 className="text-xl font-bold text-foreground">Get All Videos & Pictures</h3>
+                  </div>
+                  <p className="text-foreground/80">
+                    Scroll down to see different drive links where you can access and download her complete collection
+                    of photos and videos. Multiple cloud storage options are available for your convenience!
+                  </p>
+                </div>
               </div>
 
               <div className="grid md:grid-cols-2 gap-6 mt-8">
