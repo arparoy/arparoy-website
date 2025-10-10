@@ -39,7 +39,7 @@ const driveLinks = [
     name: "Terabox",
     description: "Extended video library",
     icon: Database,
-    url: "#",
+    url: "https://1024terabox.com/s/1DgygFY247babZmxE2j1xLg",
     color: "from-pink-500 to-rose-400",
   },
   {
