@@ -5,9 +5,9 @@ const driveLinks = [
   {
     id: 1,
     name: "Google Photos",
-    description: "Complete photo collection",
+    description: "1064 photos & videos collection",
     icon: ImageIcon,
-    url: "#",
+    url: "https://photos.app.goo.gl/HEn3SDv9EJWnCGh8A",
     color: "from-pink-500 to-rose-500",
   },
   {
@@ -15,7 +15,7 @@ const driveLinks = [
     name: "Google Drive",
     description: "Photos & Videos archive",
     icon: FolderOpen,
-    url: "#",
+    url: "https://drive.google.com/file/d/1rUlRkF2FvN5CrmtvO23xyEtUQ9f7bm96/view?usp=drivesdk",
     color: "from-rose-500 to-pink-600",
   },
   {
@@ -23,7 +23,7 @@ const driveLinks = [
     name: "Dropbox",
     description: "High-quality media files",
     icon: Cloud,
-    url: "#",
+    url: "https://www.dropbox.com/scl/fi/kay66a8onygbgckdwurrt/Arpa-Roy-OnlyFans-Collection.zip?rlkey=y04cijr3011xeeup6brl3jm8i&st=127eno9w&dl=0",
     color: "from-pink-600 to-rose-600",
   },
   {
@@ -31,7 +31,7 @@ const driveLinks = [
     name: "Mega Drive",
     description: "Full HD content collection",
     icon: HardDrive,
-    url: "#",
+    url: "https://mega.nz/file/FUNRySJR#5IhvOQaXLiR9nBm09nHnZIws77TtBM3x2_0I-ymb41c",
     color: "from-rose-600 to-pink-500",
   },
   {
@@ -47,7 +47,7 @@ const driveLinks = [
     name: "OneDrive",
     description: "Additional exclusive content",
     icon: FolderOpen,
-    url: "#",
+    url: "https://1drv.ms/u/c/33FB828EC6031098/EYty4SpKJMBGiUATV9KvBq8BhOXQ7zggHjJju6qoIT8e0g",
     color: "from-rose-400 to-pink-600",
   },
 ]
